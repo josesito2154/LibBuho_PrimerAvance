@@ -1,0 +1,7 @@
+pe\edu\utp\dwi\libbuho\servlet\RegisterServlet.class
+pe\edu\utp\dwi\libbuho\util\ConexionBD.class
+pe\edu\utp\dwi\libbuho\resources\JakartaEE11Resource.class
+pe\edu\utp\dwi\libbuho\servlet\LoginServlet.class
+pe\edu\utp\dwi\libbuho\JakartaRestConfiguration.class
+pe\edu\utp\dwi\libbuho\dao\UsuarioDAO.class
+pe\edu\utp\dwi\libbuho\model\Usuario.class
